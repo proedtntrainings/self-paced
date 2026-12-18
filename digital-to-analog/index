@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From Digital to Hands-On | Professional Educators of Tennessee</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#19293a;font:17px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}header{background:#142b49;border-bottom:5px solid #b52635;color:white;padding:20px 24px}header div{max-width:1000px;margin:auto;font-weight:800}header a{color:white;float:right;font-size:14px}main{max-width:720px;margin:55px auto;padding:0 16px}article{background:white;border:1px solid #dce3ea;border-radius:12px;box-shadow:0 8px 30px #142b4910;padding:clamp(22px,5vw,42px)}h1{font-size:clamp(28px,5vw,42px);line-height:1.13;margin:12px 0 24px;color:#142b49}.tag{font-size:13px;font-weight:800;letter-spacing:.06em;color:#b52635;text-transform:uppercase}.btn{display:inline-block;border-radius:8px;background:#b52635;color:white;font-weight:750;padding:12px 22px;text-decoration:none;margin-top:12px}.btn:focus-visible{outline:3px solid #d58900;outline-offset:3px}.note{font-size:14px;color:#657487}.error{color:#a01d2a}.disabled{background:#7b8998;cursor:not-allowed;pointer-events:none}footer{text-align:center;font-size:13px;color:#657487;padding:15px}footer a{color:#142b49}
+</style></head><body>
+<header><div>Professional Educators of Tennessee <a href="https://proedtn.org">proedtn.org</a></div></header>
+<main><article><div class="tag">Self-paced professional learning · 60 minutes</div><h1>From Digital to Hands-On: Using Technology and AI to Reimagine Classroom Instruction</h1>
+<p>Use existing digital resources and approved AI tools to create hands-on games, self-checking task cards, flexible learning pathways and meaningful feedback. Includes printable and editable teacher resources. Complete seven chapters with reading, graphics, and interactive checks. No participant name, email, or code is required.</p>
+<p>Have your PET training password ready and plan to complete the instruction in one sitting. The final assessment is completed separately in the PET portal.</p>
+<a id="launch" class="btn disabled" aria-disabled="true" href="#">Open training</a><p id="note" class="note">Training setup is in progress.</p></article></main>
+<footer>Professional Educators of Tennessee · <a href="https://proedtn.org">proedtn.org</a></footer>
+<script>
+// Replace only this one value after deploying the shared Apps Script web app.
+const APPS_SCRIPT_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzDOCji__3epyCdqzKUzEgU0UkH9faCt63MJGLtB4CeJnpRcs3HqmM8QcJoKuql2o53dQ/exec";
+if(/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(APPS_SCRIPT_WEB_APP_URL)){
+ const launch=document.getElementById('launch');
+ launch.href=APPS_SCRIPT_WEB_APP_URL+'?training=PET-006';launch.classList.remove('disabled');launch.removeAttribute('aria-disabled');
+ document.getElementById('note').textContent='The training opens on PET’s password-protected Google Apps Script page.';
+}
+</script></body></html>
